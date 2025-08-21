@@ -1,0 +1,5 @@
+{
+  "name": "PoA 코딩 교육 도우미",
+  "description": "입원 시 상병(PoA) 코딩 지침에 대한 학습 요약과 퀴즈를 제공하여 의료 정보 관리 전문가의 정확한 코딩을 돕는 교육용 웹 애플리케이션입니다.",
+  "requestFramePermissions": []
+}
